@@ -191,7 +191,7 @@ body.presentation{height:100dvh;overflow:hidden;background:var(--ms-bg);color:va
 .presentation button,.deck-back{font:400 12px/1.4 var(--ms-font-brand);background:var(--ms-surface);border:1px solid var(--ms-control-border);border-radius:6px;color:var(--ms-text);padding:9px 12px;min-height:38px;text-decoration:none}
 .presentation button:hover,.deck-back:hover{background:var(--ms-active-bg)}
 .presentation button:disabled{opacity:.45;cursor:default}
-.presentation .reveal{height:calc(100dvh - 128px);font:400 25px/1.5 var(--ms-font-brand);color:var(--ms-text)}
+.presentation .reveal{height:calc(100dvh - 128px);font:400 25px/1.5 var(--ms-font-brand);color:var(--ms-text);background:var(--ms-bg)}
 .presentation .reveal .cover{background:radial-gradient(ellipse at 80% 0,var(--ms-glow),transparent 65%)}
 .presentation .reveal .slides{text-align:left}
 .presentation .reveal .slides>section.workshop-slide{height:100%;padding:0}
