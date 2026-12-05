@@ -52,3 +52,15 @@ La app, los agentes y los ejercicios viven en https://github.com/mayrascript/gol
 ## Arquitectura Angular
 
 La edición Angular usa el diagrama actualizado con fondo marfil, servidor violeta, conectores cian y acento coral de MayraScript. El texto y las relaciones describen Angular → API local → workflow TypeScript → cuatro agentes ADK. Las llamadas de los cuatro agentes al modelo de texto se representan de forma compartida. Las etiquetas `workshop-v2-angular-starter` y `workshop-v2-angular-solution` del proyecto identifican esta edición.
+
+## Presentación del workshop
+
+Abre [las slides](https://mayrascript.github.io/multiagent-adk-workshop/slides/) desde la portada o los recursos de la guía. Incluyen 25 slides principales y 4 de consulta. Son apoyo a la explicación durante el taller: los 25–30 minutos de exposición no incluyen el tiempo de los ejercicios.
+
+El contenido editable está en `workshop/slides/deck.ts`. Cada slide tiene un ID estable para enlaces como `slides/#/tool`, título, cuerpo y fuente. Las muestras de código son texto escapado, no se ejecutan. Sus referencias apuntan a la edición `workshop-v2-angular-solution` del proyecto. Al cambiar la edición, contrasta los fragmentos con sus contratos y vuelve a revisar las afirmaciones de compatibilidad en la documentación oficial de ADK.
+
+`pnpm guide:build` también genera `docs/slides/`, copia reveal.js con su licencia y reutiliza fuentes, tema, imágenes y tokens de `guide-assets`. No se carga ningún recurso desde CDN ni se necesita una API key. Los estilos de presentación permanecen aislados bajo `.presentation` en `workshop/site/style.css`. `pnpm guide:dev` sirve la presentación bajo el mismo subdirectorio que GitHub Pages.
+
+Usa flechas, espacio, los botones o gestos táctiles para avanzar. Algunas slides muestran componentes por pasos. El índice permite saltar a cualquier tema y el control de pantalla completa aparece si el navegador lo admite. En móvil, las slides se reorganizan y permiten desplazamiento vertical para mantener texto y código legibles. La preferencia de movimiento reducido desactiva transiciones y muestra los fragmentos completos. El tema se comparte con la guía; el progreso del taller no se modifica.
+
+No se incluye vista de presentadora ni exportación PDF. Las fuentes son enlaces de consulta públicos. Los ejemplos de grafos y patrones alternativos se distinguen del workflow que implementa Golden Rentals. Para publicar, incluye las fuentes y los archivos generados en el mismo commit, después de `pnpm typecheck`, `pnpm lint` y `pnpm test`.

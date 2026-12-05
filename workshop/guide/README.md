@@ -14,6 +14,8 @@ El caso práctico es **Golden Rentals**, una marca ficticia de alojamientos. El 
 >
 > Me encuentras como **@mayrascript**. [Conoce más en MayraScript ↗](https://mayrascript.com/)
 
+[Ver presentación del workshop](https://mayrascript.github.io/multiagent-adk-workshop/slides/) para repasar conceptos, ejemplos y patrones de orquestación.
+
 ## El proyecto del taller
 
 La aplicación, los agentes y los ejercicios están en [Golden Rentals Studio](https://github.com/mayrascript/golden-rentals-studio). Este repositorio contiene la explicación paso a paso. Clona `starter` para practicar o consulta `main` para ver la solución. Esta edición Angular de la guía corresponde a las etiquetas `workshop-v2-angular-starter` y `workshop-v2-angular-solution` del proyecto.

@@ -21,6 +21,7 @@
     "scripts",
     "tests",
     "*.ts",
-    "workshop/site"
+    "workshop/site",
+    "workshop/slides"
   ]
 }

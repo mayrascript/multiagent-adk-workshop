@@ -2,7 +2,7 @@
 
 Guía paso a paso del workshop de orquestación de agentes con Google ADK, de **MayraScript**.
 
-[Leer la guía pública](https://mayrascript.github.io/multiagent-adk-workshop/) · [Abrir el proyecto del taller](https://github.com/mayrascript/golden-rentals-studio)
+[Leer la guía pública](https://mayrascript.github.io/multiagent-adk-workshop/) · [Ver presentación](https://mayrascript.github.io/multiagent-adk-workshop/slides/) · [Abrir el proyecto del taller](https://github.com/mayrascript/golden-rentals-studio)
 
 ## Para realizar el taller
 
